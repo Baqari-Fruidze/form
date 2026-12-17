@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div>
+          <h2>Course Registration</h2>
+          <p>Join Our Frontend Class</p>
+        </div>
+        <img
+          src="./images/Laptop and stacked books illustration.png"
+          alt="leptopis foto"
+        />
+      </header>
+
+      <form>
+        <div class="form-column">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" />
+        </div>
+        <div class="form-column">
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your email adress"
+          />
+        </div>
+        <div class="form-column">
+          <label for="tel">Phone</label>
+          <input type="tel" id="tel" placeholder="Enter your phone number" />
+        </div>
+        <div class="form-column">
+          <label for="course">Choose Course</label>
+          <select name="course" id="course">
+            <option value="select a course" disabled selected>
+              select a course
+            </option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="FLEXBOX">FLEXBOX</option>
+          </select>
+        </div>
+        <!-- learning mode -->
+        <div>
+          <h3>Learning Mode</h3>
+
+          <div>
+            <div>
+              <input type="radio" name="mode" id="online" />
+              <label for="online">online </label>
+            </div>
+            <div>
+              <input type="radio" name="mode" id="offline" />
+              <label for="offline">Offline</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- topics of interest  -->
+
+        <div>
+          <h3>Topics o iinterests</h3>
+          <div>
+            <div>
+              <input type="checkbox" id="html" value="html" name="interesets" />
+              <label for="html">HTLM</label>
+            </div>
+            <div>
+              <input type="checkbox" id="css" name="interests" value="css" />
+              <label for="css">CSS</label>
+            </div>
+            <div>
+              <input
+                type="checkbox"
+                id="flexbox"
+                value="flexbox"
+                name="interests"
+              />
+              <label for="flexbox">Flexbox</label>
+            </div>
+          </div>
+        </div>
+
+        <!-- texaarea conteiner -->
+
+        <div class="form-column">
+          <label for="textarea">Why do you want to join?</label>
+          <textarea
+            name="text"
+            id="textarea"
+            placeholder="Tell us in a few sentences"
+          ></textarea>
+        </div>
+
+        <div>
+          <input type="checkbox" id="terms" name="terms" value="agree" />
+          <label for="terms"> I agree to the course terms</label>
+        </div>
+        <button type="submit">Register Now</button>
+      </form>
+    </main>
+  </body>
+</html>
